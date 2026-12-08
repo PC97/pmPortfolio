@@ -1,507 +1,268 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width,initial-scale=1">
-	<title>Pranjil Chaturvedi — Senior Product Manager</title>
-	<meta name="description" content="Pranjil Chaturvedi — Senior Product Manager with 5+ years driving product strategy, growth and customer experience across consumer and AI platforms.">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-	<script src="https://cdn.tailwindcss.com"></script>
-	<script>
-		tailwind.config = {
-			theme: {
-				extend: {
-					fontFamily: {
-						serif: ['Fraunces', 'Georgia', 'serif'],
-						sans: ['Inter', 'system-ui', 'sans-serif']
-					},
-					colors: {
-						ink: '#0E1116',
-						paper: '#FAF8F3',
-						accent: '#B8763E',
-						muted: '#6B6660'
-					}
-				}
-			}
-		}
-	</script>
-	<style>
-		html, body { background: #FAF8F3; color: #0E1116; font-family: 'Inter', system-ui, sans-serif; }
-		.serif, h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; letter-spacing: -0.02em; }
-		.reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
-		.reveal.in { opacity: 1; transform: translateY(0); }
-		.link-u { position: relative; }
-		.link-u::after { content: ''; position: absolute; left: 0; right: 100%; bottom: -2px; height: 1px; background: currentColor; transition: right .3s ease; }
-		.link-u:hover::after { right: 0; }
-		::selection { background: #0E1116; color: #FAF8F3; }
-		.grain::before {
-			content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: .035;
-			background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
-		}
-	</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pranjil Chaturvedi | Senior Product Manager</title>
+<meta name="description" content="Pranjil Chaturvedi, Senior Product Manager. Founding PM at avua ($1M+ ARR), GenAI products for Google, 4 first launches of new Galaxy devices at Samsung. MBA, IIM Shillong.">
+<link rel="canonical" href="https://pc97.github.io/pmPortfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3EPC%3C/text%3E%3C/svg%3E">
+<meta name="author" content="Pranjil Chaturvedi">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pc97.github.io/pmPortfolio/">
+<meta property="og:title" content="Pranjil Chaturvedi | Senior Product Manager">
+<meta property="og:description" content="Pranjil Chaturvedi, Senior Product Manager. Founding PM at avua ($1M+ ARR), GenAI products for Google, 4 first launches of new Galaxy devices at Samsung. MBA, IIM Shillong.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{line-height:1.55;font-size:15px}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1 em,.headline em{white-space:nowrap}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 16px}
+section{padding:32px 0}
+.top{position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:54px}
+.top nav{display:none}
+.brand{text-decoration:none;font-weight:700}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.sec-head p{font-size:13px}
+.nav-btns{display:flex;gap:6px;flex-shrink:0}
+.nav-btns button{width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:18px;line-height:1;font-family:Poppins,system-ui,sans-serif}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:16px;padding:4px 16px 14px;margin:0 -16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.track::-webkit-scrollbar{display:none}
+.track>*{scroll-snap-align:start;flex:0 0 80%}
+.track.stats>*{flex-basis:44%}
+.stat{display:flex;flex-direction:column}
+.stat .num{font-size:30px;line-height:1.1;font-weight:700}
+.stat .lbl{font-size:14px;font-weight:600;margin-top:4px;line-height:1.3}
+.stat .ctx{font-size:12.5px;margin-top:6px;line-height:1.35}
+.cases{display:grid;gap:10px}
+.case{text-decoration:none;display:flex;flex-direction:row;align-items:stretch}
+.case img,.case .ph{width:104px;flex-shrink:0;object-fit:cover;aspect-ratio:auto;align-self:stretch;min-height:104px;height:auto}
+.case .ph{display:grid;place-items:center;font-weight:700;font-size:11px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:6px}
+.case .c-body{padding:10px 12px;display:flex;flex-direction:column;flex:1;min-width:0}
+.case .c-meta{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.case .c-title{font-size:15.5px;font-weight:700;margin:2px 0 3px;line-height:1.25}
+.case .c-text{font-size:13px;line-height:1.4;flex:1}
+.case .c-link{display:none;font-size:13px;font-weight:600;margin-top:10px}
+details.role{margin:0}
+.tl{position:relative;padding-left:26px}
+.tl::before,.tl::after{content:"";position:absolute;left:8px;top:12px;bottom:12px;width:2px;border-radius:2px}
+.tl::before{background:var(--tl-line,#e5e5e5)}
+.tl::after{background:var(--tl,#111);transform-origin:top}
+.tl-item{position:relative;margin-bottom:10px}
+.tl-dot{position:absolute;left:-24px;top:18px;width:14px;height:14px;border-radius:50%;background:var(--tl-bg,#fff);border:3px solid var(--tl,#111);z-index:1}
+@keyframes tl-grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.35)}100%{transform:scale(1)}}
+@keyframes fade-up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+ .hero .wrap>*{animation:fade-up .7s ease both}
+ .hero .wrap>*:nth-child(2){animation-delay:.08s}
+ .hero .wrap>*:nth-child(3){animation-delay:.16s}
+ .hero .wrap>*:nth-child(4){animation-delay:.24s}
+ .hero .wrap>*:nth-child(5){animation-delay:.32s}
+ .hero .wrap>*:nth-child(n+6){animation-delay:.4s}
+ @supports (animation-timeline:view()){
+  .tl::after{animation:tl-grow linear both;animation-timeline:view();animation-range:entry 30% cover 75%}
+  .tl-item>details{animation:rise linear both;animation-timeline:view();animation-range:entry 5% entry 60%}
+  .tl-dot{animation:pop linear both;animation-timeline:view();animation-range:entry 30% entry 80%}
+  .case,.sam-head,.edu,.contact-box{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 50%}
+ }
+}
+details.role summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:start}
+details.role summary::-webkit-details-marker{display:none}
+.r-co{font-size:17px;font-weight:700;line-height:1.25}
+.r-title{font-size:14px;grid-column:1}
+.r-meta{font-size:12.5px;grid-column:1}
+.r-key{font-size:13px;font-weight:600;grid-column:1/-1;margin-top:6px}
+.r-toggle{grid-column:2;grid-row:1/span 3;font-size:12px;font-weight:600;white-space:nowrap;padding:5px 10px;border-radius:99px}
+.r-toggle .o{display:none}
+details[open] .r-toggle .o{display:inline}
+details[open] .r-toggle .c{display:none}
+.r-body{padding:0 16px 16px}
+.r-about{font-size:13.5px;margin-bottom:8px}
+.r-sub{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:14px 0 6px}
+.r-body ul{padding-left:18px}
+.r-body li{margin-bottom:7px;font-size:14.5px}
+.sam-car{margin-top:16px}
+.sam-car .sec-head{margin-bottom:6px}
+.track.tiles>*{flex-basis:44%}
+.track.skills>*{flex-basis:74%}
+.tile b{display:block;font-size:22px;line-height:1.15}
+.tile span{font-size:12.5px;line-height:1.35;display:block;margin-top:4px}
+.carriers{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.carriers li{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:99px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:8px}
+.sk{margin:0}
+.sk h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.edu b{display:block;font-size:14px;line-height:1.3}
+.edu span{font-size:12.5px;display:block;margin-top:3px;line-height:1.35}
+.links{display:grid;gap:8px;margin-top:16px}
+.links a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;padding:12px 14px;font-size:14.5px;font-weight:600}
+.links a span{font-weight:400;overflow-wrap:anywhere;text-align:right}
+footer{padding:20px 0 32px;font-size:12.5px;text-align:center}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:14px;padding:10px 16px}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+@media (min-width:640px){
+ .track>*{flex-basis:46%}
+ .track.stats>*{flex-basis:30%}
+ .track.tiles>*{flex-basis:30%}
+ .track.skills>*{flex-basis:44%}
+ .edu-grid{grid-template-columns:repeat(4,1fr)}
+ .links{grid-template-columns:1fr 1fr}
+ .cases{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+ body{font-size:16px}
+ .wrap{padding:0 32px}
+ section{padding:56px 0}
+ .top .wrap{height:62px}
+ .top nav{display:flex;gap:22px}
+ .top nav a{text-decoration:none;font-size:14px}
+ .track{margin:0;padding:4px 0 14px;scroll-padding-left:0}
+ .track>*{flex-basis:calc((100% - 24px)/3)}
+ .track.stats>*{flex-basis:calc((100% - 48px)/5)}
+ .r-body ul{columns:2;column-gap:36px}
+ .r-body li{break-inside:avoid}
+ .static-lg .nav-btns,.static-lg .hint{display:none}
+ .sam-car{margin-top:0}
+ .track.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;overflow:visible;padding:0;margin:0}
+ .track.skills{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;overflow:visible;padding:0;margin:0}
+ .stat .num{font-size:36px}
+ .cases{grid-template-columns:repeat(3,1fr);gap:20px}
+ .case{flex-direction:column}
+ .case img,.case .ph{width:100%;aspect-ratio:16/10;min-height:0}
+ .case .c-body{padding:14px 16px 16px}
+ .case .c-title{font-size:17px}
+ .case .c-text{font-size:14px}
+ .case .c-link{display:block}
+ .tl{padding-left:34px}
+ .tl-dot{left:-32px}
+}
+
+:root{--ink:#111;--muted:#5f6368;--line:#e6e6e6;--acc:#2563eb;--soft:#eef3ff;--tl:var(--acc);--tl-line:var(--line);--tl-bg:#fff}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:#fff}
+.top{background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
+.top nav a{color:var(--muted)}.top nav a:hover{color:var(--ink)}
+.top .top-cv{border:1px solid var(--ink);border-radius:8px;padding:6px 14px}
+h2{font-size:22px;letter-spacing:-.015em;font-weight:700}
+.hint{color:var(--muted)}
+.hero{padding:26px 0 4px}
+.eyebrow{display:inline-block;font-size:12px;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:99px;font-weight:600}
+.hero h1{font-size:31px;line-height:1.12;letter-spacing:-.03em;margin:14px 0 10px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.lede{color:#333}
+.btn{border-radius:8px;border:1px solid var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}
+.nav-btns button{border:1px solid var(--line);background:#fff;color:var(--ink)}
+.stat{border:1px solid var(--line);border-radius:12px;padding:14px}
+.stat .num{color:var(--acc);letter-spacing:-.02em}
+.stat .ctx{color:var(--muted)}
+.samsung{background:#f6f8fc;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sam-big{display:flex;align-items:center;gap:14px;margin:12px 0 8px}
+.big{font-size:76px;font-weight:800;line-height:.9;color:var(--acc);letter-spacing:-.05em}
+.big-txt{font-size:18px;font-weight:700;line-height:1.25}
+.sam-text{color:#333;font-size:14.5px}
+.carriers li{background:#fff;border:1px solid var(--line)}
+.tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}
+.tile span{color:var(--muted)}
+details.role{border:1px solid var(--line);border-radius:12px}
+details.role[open]{border-color:#c9d8fb}
+.r-title{color:#333}.r-meta{color:var(--muted)}.r-key{color:var(--acc)}
+.r-toggle{background:var(--soft);color:var(--acc)}
+.r-about{color:var(--muted)}.r-sub{color:var(--acc)}
+.r-body li::marker{color:var(--acc)}
+.case{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.case .ph{background:var(--soft);color:var(--acc)}
+.c-meta{color:var(--acc)}.c-text{color:var(--muted)}
+.case:hover{border-color:var(--acc)}
+.chips span{background:#f3f4f6}
+.sk{border:1px solid var(--line);border-radius:12px;padding:12px}
+.sk h3{color:var(--muted)}
+.edu{border:1px solid var(--line);border-radius:12px;padding:12px}
+.edu span{color:var(--muted)}
+.c-lede{font-size:18px;font-weight:600;margin-top:6px}
+.links a{border:1px solid var(--line);border-radius:10px}
+.links a span{color:var(--muted)}
+.links a:hover{border-color:var(--acc)}
+footer{color:var(--muted);border-top:1px solid var(--line)}
+@media (min-width:960px){
+ .hero{padding:72px 0 16px}.hero h1{font-size:56px;max-width:860px}.lede{font-size:18px;max-width:700px}
+ h2{font-size:28px}
+ .samsung .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:44px;align-items:center}
+ .sam-grid{grid-template-columns:1fr 1fr;margin-top:0}
+ .big{font-size:132px}.big-txt{font-size:26px}
+}
+</style>
 </head>
-
-<body class="grain">
-
-	<!-- Nav -->
-	<nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-paper/75 border-b border-ink/5">
-		<div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-			<a href="#top" class="serif text-base md:text-lg tracking-tight">Pranjil <span class="text-accent">·</span> Chaturvedi</a>
-			<ul class="hidden md:flex gap-8 text-sm text-muted">
-				<li><a href="#chapter-01" class="hover:text-ink transition">Story</a></li>
-				<li><a href="#chapter-02" class="hover:text-ink transition">Journey</a></li>
-				<li><a href="#chapter-03" class="hover:text-ink transition">Work</a></li>
-				<li><a href="#chapter-04" class="hover:text-ink transition">Toolkit</a></li>
-				<li><a href="#chapter-05" class="hover:text-ink transition">Contact</a></li>
-			</ul>
-			<a href="assets/Pranjil Chaturvedi CV.pdf" target="_blank" class="hidden md:inline-block text-sm border border-ink/20 px-4 py-2 hover:border-ink hover:bg-ink hover:text-paper transition">CV ↗</a>
-		</div>
-	</nav>
-
-	<main id="top" class="relative z-10">
-
-		<!-- CHAPTER 01: HERO -->
-		<section id="chapter-01" class="min-h-screen flex flex-col justify-center px-6 pt-32 pb-20">
-			<div class="max-w-6xl mx-auto w-full">
-				<div class="flex items-center gap-3 text-[11px] tracking-[0.35em] text-muted uppercase mb-10 reveal">
-					<span class="serif text-base normal-case tracking-normal">Ch. 01</span>
-					<span class="w-12 h-px bg-muted/40"></span>
-					<span>Hello</span>
-				</div>
-				<h1 class="serif text-[2.5rem] sm:text-5xl md:text-6xl lg:text-7xl leading-[1.05] reveal max-w-5xl">
-					I'm Pranjil — a <em class="text-accent not-italic">senior product manager</em> turning ambiguous problems into experiences customers love.
-				</h1>
-				<p class="mt-8 text-lg md:text-xl text-muted max-w-2xl reveal leading-relaxed">
-					5+ years across product, growth and engineering — from shipping Galaxy devices at Samsung to leading AI hiring platforms today.
-				</p>
-
-				<div class="mt-14 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl reveal">
-					<div>
-						<p class="serif text-3xl md:text-4xl">5+</p>
-						<p class="text-xs text-muted mt-1 tracking-wide">years in product</p>
-					</div>
-					<div>
-						<p class="serif text-3xl md:text-4xl">$5M</p>
-						<p class="text-xs text-muted mt-1 tracking-wide">B2B program at Samsung</p>
-					</div>
-					<div>
-						<p class="serif text-3xl md:text-4xl">30%</p>
-						<p class="text-xs text-muted mt-1 tracking-wide">paid conversion lift</p>
-					</div>
-					<div>
-						<p class="serif text-3xl md:text-4xl">1M+</p>
-						<p class="text-xs text-muted mt-1 tracking-wide">jobs onboarded</p>
-					</div>
-				</div>
-
-				<div class="mt-14 flex flex-wrap items-center gap-4 reveal">
-					<a href="#chapter-05" class="bg-ink text-paper px-7 py-3 text-sm tracking-wide hover:bg-accent transition">Get in touch</a>
-					<a href="assets/Pranjil Chaturvedi CV.pdf" target="_blank" class="px-7 py-3 text-sm tracking-wide border border-ink/20 hover:border-ink transition">Download CV</a>
-					<div class="ml-1 flex items-center gap-5">
-						<a href="https://linkedin.com/in/pranjil" target="_blank" class="link-u text-sm text-muted hover:text-ink">LinkedIn ↗</a>
-						<a href="https://github.com/pc97" target="_blank" class="link-u text-sm text-muted hover:text-ink">GitHub ↗</a>
-					</div>
-				</div>
-
-				<a href="#chapter-02" class="mt-20 inline-flex items-center gap-3 text-xs tracking-[0.3em] text-muted uppercase reveal hover:text-ink transition">
-					Continue the story
-					<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14m0 0l-6-6m6 6l6-6"/></svg>
-				</a>
-			</div>
-		</section>
-
-		<!-- CHAPTER 02: JOURNEY -->
-		<section id="chapter-02" class="px-6 py-24 md:py-32 border-t border-ink/10">
-			<div class="max-w-6xl mx-auto">
-				<div class="flex items-center gap-3 text-[11px] tracking-[0.35em] text-muted uppercase mb-6 reveal">
-					<span class="serif text-base normal-case tracking-normal">Ch. 02</span>
-					<span class="w-12 h-px bg-muted/40"></span>
-					<span>The Journey</span>
-				</div>
-				<h2 class="serif text-3xl md:text-5xl mb-16 reveal max-w-3xl leading-tight">From shipping Galaxy devices to leading AI hiring platforms.</h2>
-
-				<ol class="space-y-14 md:space-y-16">
-
-					<li class="grid md:grid-cols-12 gap-4 md:gap-6 reveal pb-14 md:pb-16 border-b border-ink/10">
-						<div class="md:col-span-3">
-							<p class="text-sm text-accent font-medium tracking-wide">Now · Nov 2025 →</p>
-							<p class="text-sm text-muted mt-1">Delhi</p>
-						</div>
-						<div class="md:col-span-9">
-							<h3 class="serif text-2xl md:text-3xl">Technical Product Manager <span class="text-muted font-sans text-base font-normal">— AVUA AI Hiring</span></h3>
-							<p class="mt-2 text-muted">Leading product roadmap for an AI hiring platform serving B2B and B2C.</p>
-							<ul class="mt-5 space-y-3 text-[15px]">
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Drove 0→1 of contract management platform from concept to launch.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Partnered with Marketing for a <strong class="font-semibold">30% lift in paid user conversion</strong> via funnel A/B tests and pricing optimisation.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Built 3rd-party partnerships as a 1→100 growth strategy — onboarded <strong class="font-semibold">1M+ jobs</strong>, 3× site visits.</li>
-							</ul>
-						</div>
-					</li>
-
-					<li class="grid md:grid-cols-12 gap-4 md:gap-6 reveal pb-14 md:pb-16 border-b border-ink/10">
-						<div class="md:col-span-3">
-							<p class="text-sm text-accent font-medium tracking-wide">May 2025 — Jan 2026</p>
-							<p class="text-sm text-muted mt-1">Hyderabad</p>
-						</div>
-						<div class="md:col-span-9">
-							<h3 class="serif text-2xl md:text-3xl">Product Manager · Lead Consultant for Google <span class="text-muted font-sans text-base font-normal">— Virtusa</span></h3>
-							<p class="mt-2 text-muted">Owned vision and roadmap for two GenAI LLM-based products.</p>
-							<ul class="mt-5 space-y-3 text-[15px]">
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Directed product strategy by gathering stakeholder input and securing executive buy-in.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Led KPI analytics dashboard initiative — <strong class="font-semibold">25% faster decision-making</strong> across teams.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Expanded API-first RAG systems — removed <strong class="font-semibold">3K+ manual hours</strong> and lifted test coverage 30%.</li>
-							</ul>
-						</div>
-					</li>
-
-					<li class="grid md:grid-cols-12 gap-4 md:gap-6 reveal pb-14 md:pb-16 border-b border-ink/10">
-						<div class="md:col-span-3">
-							<p class="text-sm text-accent font-medium tracking-wide">Apr — May 2024</p>
-							<p class="text-sm text-muted mt-1">Bangalore</p>
-						</div>
-						<div class="md:col-span-9">
-							<h3 class="serif text-2xl md:text-3xl">Product Manager · Internship <span class="text-muted font-sans text-base font-normal">— ServiceNow</span></h3>
-							<p class="mt-2 text-muted">SaaS cloud cost optimisation — competitive landscape and MVP scoping.</p>
-							<ul class="mt-5 space-y-3 text-[15px]">
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Sized <strong class="font-semibold">$213M TAM</strong> and identified strategic product directions.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Benchmarked 2 key competitors; recommended MVP solutions by priority.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Authored 3 EPICs and 17 user stories with cross-functional teams.</li>
-							</ul>
-						</div>
-					</li>
-
-					<li class="grid md:grid-cols-12 gap-4 md:gap-6 reveal">
-						<div class="md:col-span-3">
-							<p class="text-sm text-accent font-medium tracking-wide">Jun 2019 — Jun 2023</p>
-							<p class="text-sm text-muted mt-1">Noida</p>
-						</div>
-						<div class="md:col-span-9">
-							<h3 class="serif text-2xl md:text-3xl">Product Manager <span class="text-muted font-sans text-base font-normal">— Samsung R&amp;D</span></h3>
-							<p class="mt-2 text-muted">Led 4 launches and 26+ SW upgrades across global markets and telecom operators.</p>
-							<ul class="mt-5 space-y-3 text-[15px]">
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Translated PRDs into delivery roadmaps; managed scope, timelines and KPIs across product cycles.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Led first-launch testing for <strong class="font-semibold">3 Galaxy devices with Jio</strong> — resolved 100+ Day-1 issues.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Drove 4G LTE Namaste Wi-Fi rollout at Nepal Door Sanchar — <strong class="font-semibold">10K+ users</strong> impacted nationwide.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Built an automation tool that saved <strong class="font-semibold">2 person-months</strong> and improved accuracy.</li>
-								<li class="flex gap-3"><span class="text-accent shrink-0">→</span>Won Q1 &amp; Q4 '22 awards for leading <strong class="font-semibold">$5M B2B program</strong>.</li>
-							</ul>
-						</div>
-					</li>
-				</ol>
-
-				<!-- Education -->
-				<div class="mt-24 pt-12 border-t border-ink/10 grid md:grid-cols-2 gap-12 reveal">
-					<div>
-						<p class="text-[11px] tracking-[0.35em] text-muted uppercase mb-3">Education</p>
-						<h4 class="serif text-2xl">IIM Shillong</h4>
-						<p class="text-sm text-muted mt-2">MBA (PGPM) · Score 80% · Jun 2023 – Mar 2025</p>
-						<p class="text-sm text-muted mt-1">Coursework: Product Management · Strategy · Marketing · Pricing</p>
-					</div>
-					<div>
-						<p class="text-[11px] tracking-[0.35em] text-muted uppercase mb-3">&nbsp;</p>
-						<h4 class="serif text-2xl">J.C. Bose University, YMCA</h4>
-						<p class="text-sm text-muted mt-2">B.E. Computer Science · CGPA 8.2/10 · Jun 2015 – Mar 2019</p>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- CHAPTER 03: WORK -->
-		<section id="chapter-03" class="px-6 py-24 md:py-32 border-t border-ink/10 bg-ink/[0.025]">
-			<div class="max-w-6xl mx-auto">
-				<div class="flex items-center gap-3 text-[11px] tracking-[0.35em] text-muted uppercase mb-6 reveal">
-					<span class="serif text-base normal-case tracking-normal">Ch. 03</span>
-					<span class="w-12 h-px bg-muted/40"></span>
-					<span>Selected Work</span>
-				</div>
-				<h2 class="serif text-3xl md:text-5xl mb-4 reveal max-w-3xl leading-tight">Case studies that earned a seat at the table.</h2>
-				<p class="text-muted max-w-2xl mb-16 reveal text-[15px] leading-relaxed">A mix of national-level competition wins, app teardowns and side builds — each reflects how I think about users, business and trade-offs.</p>
-
-				<div class="grid md:grid-cols-2 gap-x-10 gap-y-16">
-
-					<!-- Saregama -->
-					<article class="reveal group">
-						<a href="assets/Saregama_Anonymous.pdf" target="_blank" class="block">
-							<div class="overflow-hidden bg-ink/5 aspect-[4/3] mb-6">
-								<img src="assets/images/1_Saregama.png" alt="Saregama case study" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700">
-							</div>
-							<div class="flex items-baseline gap-3 text-[10px] tracking-[0.25em] text-accent uppercase mb-2">
-								<span>Top 3 of 3,000 teams</span>
-								<span class="text-muted/50">·</span>
-								<span class="text-muted">GTM Strategy</span>
-							</div>
-							<h3 class="serif text-2xl group-hover:text-accent transition">Saregama Business Case</h3>
-							<p class="text-muted mt-2 text-[15px] leading-relaxed">Digitally transforming influencer marketing — a business plan and go-to-market strategy delivered through a web portal.</p>
-							<p class="mt-4 text-sm font-medium link-u inline-block">Read case study →</p>
-						</a>
-					</article>
-
-					<!-- BigBasket -->
-					<article class="reveal group">
-						<a href="assets/BigBasket_Anonymous.pdf" target="_blank" class="block">
-							<div class="overflow-hidden bg-ink/5 aspect-[4/3] mb-6">
-								<img src="assets/images/2_BigBasket.png" alt="BigBasket teardown" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700">
-							</div>
-							<div class="flex items-baseline gap-3 text-[10px] tracking-[0.25em] text-accent uppercase mb-2">
-								<span>2nd of 475 teams</span>
-								<span class="text-muted/50">·</span>
-								<span class="text-muted">App Teardown</span>
-							</div>
-							<h3 class="serif text-2xl group-hover:text-accent transition">BigBasket Teardown</h3>
-							<p class="text-muted mt-2 text-[15px] leading-relaxed">Detailed teardown targeting customer pain points, with 1→10 growth features to lift adoption and retention.</p>
-							<p class="mt-4 text-sm font-medium link-u inline-block">Read case study →</p>
-						</a>
-					</article>
-
-					<!-- Cult + Practo -->
-					<article class="reveal group">
-						<a href="assets/CultFit+Practo_ANONYMOUS.pdf" target="_blank" class="block">
-							<div class="overflow-hidden bg-ink/5 aspect-[4/3] mb-6">
-								<img src="assets/images/3_CultPracto.png" alt="Cult + Practo synergy" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700">
-							</div>
-							<div class="flex items-baseline gap-3 text-[10px] tracking-[0.25em] text-accent uppercase mb-2">
-								<span>App Synergy</span>
-								<span class="text-muted/50">·</span>
-								<span class="text-muted">Strategy</span>
-							</div>
-							<h3 class="serif text-2xl group-hover:text-accent transition">Cult.fit × Practo</h3>
-							<p class="text-muted mt-2 text-[15px] leading-relaxed">Merging best of both apps — analysis of the synergies and product opportunities when fitness meets healthcare.</p>
-							<p class="mt-4 text-sm font-medium link-u inline-block">Read case study →</p>
-						</a>
-					</article>
-
-					<!-- Google Maps -->
-					<article class="reveal group">
-						<a href="assets/4_GoogleMaps.pdf" target="_blank" class="block">
-							<div class="overflow-hidden bg-ink/5 aspect-[4/3] mb-6">
-								<img src="assets/images/4_GMaps.png" alt="Google Maps feature" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700">
-							</div>
-							<div class="flex items-baseline gap-3 text-[10px] tracking-[0.25em] text-accent uppercase mb-2">
-								<span>College Winner</span>
-								<span class="text-muted/50">·</span>
-								<span class="text-muted">Feature Spec</span>
-							</div>
-							<h3 class="serif text-2xl group-hover:text-accent transition">Google Maps · Personalised Travel Guide</h3>
-							<p class="text-muted mt-2 text-[15px] leading-relaxed">Introducing a personalised travel-guide feature inside Maps — built around how people actually plan trips.</p>
-							<p class="mt-4 text-sm font-medium link-u inline-block">Read case study →</p>
-						</a>
-					</article>
-
-					<!-- Indigo -->
-					<article class="reveal group">
-						<a href="assets/5_Indigo.pdf" target="_blank" class="block">
-							<div class="overflow-hidden bg-ink/5 aspect-[4/3] mb-6">
-								<img src="assets/images/5_Indigo.png" alt="Indigo CAC strategy" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700">
-							</div>
-							<div class="flex items-baseline gap-3 text-[10px] tracking-[0.25em] text-accent uppercase mb-2">
-								<span>CAC Reduction</span>
-								<span class="text-muted/50">·</span>
-								<span class="text-muted">Growth Strategy</span>
-							</div>
-							<h3 class="serif text-2xl group-hover:text-accent transition">IndiGo · Direct-Booking Strategy</h3>
-							<p class="text-muted mt-2 text-[15px] leading-relaxed">A business strategy for onboarding customers directly on the IndiGo website — reducing CAC and aggregator dependence.</p>
-							<p class="mt-4 text-sm font-medium link-u inline-block">Read case study →</p>
-						</a>
-					</article>
-
-					<!-- Flipkart Minutes -->
-					<article class="reveal group">
-						<a href="assets/6_Flipkart.pdf" target="_blank" class="block">
-							<div class="overflow-hidden bg-ink/5 aspect-[4/3] mb-6">
-								<img src="assets/images/6_Flipkart.png" alt="Flipkart Minutes" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700">
-							</div>
-							<div class="flex items-baseline gap-3 text-[10px] tracking-[0.25em] text-accent uppercase mb-2">
-								<span>Quick Commerce</span>
-								<span class="text-muted/50">·</span>
-								<span class="text-muted">GTM</span>
-							</div>
-							<h3 class="serif text-2xl group-hover:text-accent transition">Flipkart Minutes</h3>
-							<p class="text-muted mt-2 text-[15px] leading-relaxed">An entry strategy for Flipkart's quick-commerce play — from positioning to operating model trade-offs.</p>
-							<p class="mt-4 text-sm font-medium link-u inline-block">Read case study →</p>
-						</a>
-					</article>
-
-					<!-- Help app -->
-					<article class="reveal group">
-						<a href="https://github.com/PC97/Help-app" target="_blank" class="block">
-							<div class="overflow-hidden bg-ink/5 aspect-[4/3] mb-6 grid grid-cols-3 gap-1 p-4">
-								<img src="assets/images/help1.png" alt="" class="w-full h-full object-contain">
-								<img src="assets/images/help2.png" alt="" class="w-full h-full object-contain">
-								<img src="assets/images/help3.png" alt="" class="w-full h-full object-contain">
-							</div>
-							<div class="flex items-baseline gap-3 text-[10px] tracking-[0.25em] text-accent uppercase mb-2">
-								<span>Hackathon Winner · 1 of 128</span>
-								<span class="text-muted/50">·</span>
-								<span class="text-muted">Android · 0→1</span>
-							</div>
-							<h3 class="serif text-2xl group-hover:text-accent transition">HELP — SOS Safety App</h3>
-							<p class="text-muted mt-2 text-[15px] leading-relaxed">A user-centric SOS app to alert loved ones in unsafe or medical-emergency situations. Won the HackerEarth Zenith Hackathon.</p>
-							<p class="mt-4 text-sm font-medium link-u inline-block">View on GitHub →</p>
-						</a>
-					</article>
-
-					<!-- Vibe Coded site -->
-					<article class="reveal group">
-						<a href="https://id-preview--d2048015-261e-444b-973c-0d7e99398b90.lovable.app/screener" target="_blank" class="block">
-							<div class="overflow-hidden bg-gradient-to-br from-ink to-ink/80 aspect-[4/3] mb-6 flex items-center justify-center text-paper p-8">
-								<div class="text-center">
-									<p class="serif text-4xl md:text-5xl mb-2">Vibe Coded</p>
-									<p class="text-xs tracking-[0.3em] uppercase text-paper/60">Lovable · Supabase</p>
-								</div>
-							</div>
-							<div class="flex items-baseline gap-3 text-[10px] tracking-[0.25em] text-accent uppercase mb-2">
-								<span>Side Build</span>
-								<span class="text-muted/50">·</span>
-								<span class="text-muted">AI Prototyping</span>
-							</div>
-							<h3 class="serif text-2xl group-hover:text-accent transition">Production-Grade Vibe-Coded Web App</h3>
-							<p class="text-muted mt-2 text-[15px] leading-relaxed">End-to-end web app built using prompts, Lovable and Supabase — proving how PMs can ship production-grade tools without an engineering team.</p>
-							<p class="mt-4 text-sm font-medium link-u inline-block">Visit live site →</p>
-						</a>
-					</article>
-
-				</div>
-			</div>
-		</section>
-
-		<!-- CHAPTER 04: TOOLKIT -->
-		<section id="chapter-04" class="px-6 py-24 md:py-32 border-t border-ink/10">
-			<div class="max-w-6xl mx-auto">
-				<div class="flex items-center gap-3 text-[11px] tracking-[0.35em] text-muted uppercase mb-6 reveal">
-					<span class="serif text-base normal-case tracking-normal">Ch. 04</span>
-					<span class="w-12 h-px bg-muted/40"></span>
-					<span>The Toolkit</span>
-				</div>
-				<h2 class="serif text-3xl md:text-5xl mb-16 reveal max-w-3xl leading-tight">How I get from problem to product.</h2>
-
-				<div class="grid md:grid-cols-2 gap-x-12 gap-y-12">
-					<div class="reveal">
-						<p class="text-[11px] tracking-[0.35em] text-accent uppercase mb-4">01 — Product</p>
-						<div class="flex flex-wrap gap-2">
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Roadmap</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Growth Strategy</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">PRDs</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">A/B Testing</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">User Research</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Pricing</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">GTM</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Market Research</span>
-						</div>
-					</div>
-					<div class="reveal">
-						<p class="text-[11px] tracking-[0.35em] text-accent uppercase mb-4">02 — Growth & Analytics</p>
-						<div class="flex flex-wrap gap-2">
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">SQL</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Funnel Analysis</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Google Analytics</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Experimentation</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Data-Driven Decisions</span>
-						</div>
-					</div>
-					<div class="reveal">
-						<p class="text-[11px] tracking-[0.35em] text-accent uppercase mb-4">03 — AI & Technology</p>
-						<div class="flex flex-wrap gap-2">
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">RAG Systems</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Agentic AI</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">AI Prototyping</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">APIs</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Python</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">React</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">JIRA</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Figma</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Miro</span>
-							<span class="px-3 py-1.5 border border-ink/15 text-sm">Excel</span>
-						</div>
-					</div>
-					<div class="reveal">
-						<p class="text-[11px] tracking-[0.35em] text-accent uppercase mb-4">04 — Certifications</p>
-						<ul class="space-y-3 text-[15px]">
-							<li class="flex gap-3"><span class="text-accent">◆</span>Certified Scrum Product Owner (CSPO)</li>
-							<li class="flex gap-3"><span class="text-accent">◆</span>AI for Product Management — Google &amp; Pendo</li>
-						</ul>
-					</div>
-				</div>
-
-				<!-- Achievements -->
-				<div class="mt-24 pt-12 border-t border-ink/10 reveal">
-					<p class="text-[11px] tracking-[0.35em] text-muted uppercase mb-8">Selected Achievements</p>
-					<div class="grid md:grid-cols-3 gap-8">
-						<div>
-							<p class="serif text-3xl text-accent">3<sup class="text-base">rd</sup></p>
-							<p class="mt-2 text-[15px]">of <strong>3,000 teams</strong> · Saregama Business Case Competition (GTM strategy).</p>
-						</div>
-						<div>
-							<p class="serif text-3xl text-accent">2<sup class="text-base">nd</sup></p>
-							<p class="mt-2 text-[15px]">of <strong>475 teams</strong> · BigBasket product teardown — 1→10 growth features.</p>
-						</div>
-						<div>
-							<p class="serif text-3xl text-accent">1<sup class="text-base">st</sup></p>
-							<p class="mt-2 text-[15px]">of <strong>128 teams</strong> · Zenith Hackathon by HackerEarth — SOS safety app.</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- CHAPTER 05: CONTACT -->
-		<section id="chapter-05" class="px-6 py-24 md:py-32 border-t border-ink/10 bg-ink text-paper">
-			<div class="max-w-6xl mx-auto">
-				<div class="flex items-center gap-3 text-[11px] tracking-[0.35em] text-paper/60 uppercase mb-6 reveal">
-					<span class="serif text-base normal-case tracking-normal">Ch. 05</span>
-					<span class="w-12 h-px bg-paper/30"></span>
-					<span>Let's Talk</span>
-				</div>
-				<h2 class="serif text-4xl md:text-6xl reveal max-w-4xl leading-tight">If you're hiring for a senior PM who can <em class="text-accent not-italic">own the outcome</em> — let's talk.</h2>
-				<p class="mt-8 text-lg text-paper/70 max-w-2xl reveal leading-relaxed">
-					I'm currently open to senior product roles where strategy, AI and customer obsession meet.
-				</p>
-
-				<div class="mt-12 flex flex-wrap items-center gap-4 reveal">
-					<a href="mailto:pranjilc@gmail.com" class="bg-accent text-ink px-7 py-3 text-sm tracking-wide hover:bg-paper transition">Email me ↗</a>
-					<a href="assets/Pranjil Chaturvedi CV.pdf" target="_blank" class="px-7 py-3 text-sm tracking-wide border border-paper/30 hover:border-paper transition">Download CV</a>
-					<a href="https://linkedin.com/in/pranjil" target="_blank" class="px-7 py-3 text-sm tracking-wide border border-paper/30 hover:border-paper transition">LinkedIn ↗</a>
-				</div>
-
-				<div class="mt-20 pt-10 border-t border-paper/10 grid md:grid-cols-3 gap-8 text-sm reveal">
-					<div>
-						<p class="text-[11px] tracking-[0.35em] text-paper/50 uppercase mb-2">Email</p>
-						<a href="mailto:pranjilc@gmail.com" class="link-u">pranjilc@gmail.com</a>
-					</div>
-					<div>
-						<p class="text-[11px] tracking-[0.35em] text-paper/50 uppercase mb-2">Phone</p>
-						<a href="tel:+918512040212" class="link-u">+91 85120 40212</a>
-					</div>
-					<div>
-						<p class="text-[11px] tracking-[0.35em] text-paper/50 uppercase mb-2">Based in</p>
-						<p>Delhi, India</p>
-					</div>
-				</div>
-			</div>
-		</section>
-
-	</main>
-
-	<footer class="px-6 py-8 border-t border-ink/10 text-sm text-muted relative z-10">
-		<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-2">
-			<p>© 2026 Pranjil Chaturvedi · All rights reserved</p>
-			<p>Crafted with care · Updated May 2026</p>
-		</div>
-	</footer>
-
-	<script>
-		// Reveal-on-scroll
-		const io = new IntersectionObserver((entries) => {
-			entries.forEach(e => {
-				if (e.isIntersecting) {
-					e.target.classList.add('in');
-					io.unobserve(e.target);
-				}
-			});
-		}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-		document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-	</script>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top">Pranjil Chaturvedi</a>
+<nav><a href="#numbers">Numbers</a><a href="#samsung">Samsung</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+<a class="btn top-cv" href="assets/Pranjil_Chaturvedi_CV.pdf" target="_blank" rel="noopener">CV</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="eyebrow">Senior Product Manager</span>
+<h1>I build products from <em>0-to-1</em> and then grow them.</h1>
+<p class="lede">Founding PM at avua, an AI hiring platform I took to $1M+ ARR. Before that I shipped GenAI products for Google and led 4 first launches of new Galaxy devices at Samsung. MBA, IIM Shillong.</p>
+<div class="cta-row"><a class="btn primary" href="#contact">Get in touch</a><a class="btn" href="assets/Pranjil_Chaturvedi_CV.pdf" target="_blank" rel="noopener">Download CV</a></div></div></section>
+<section id="numbers"><div class="wrap carousel">
+<div class="sec-head"><div><h2>Numbers that matter</h2><p class="hint">Swipe for more</p></div><div class="nav-btns"><button type="button" data-dir="-1" aria-label="Previous">&#8249;</button><button type="button" data-dir="1" aria-label="Next">&#8250;</button></div></div>
+<div class="track stats"><div class="stat"><span class="num">$1M+</span><span class="lbl">ARR at avua</span><span class="ctx">Built 0-to-1 with a 12-member team</span></div><div class="stat"><span class="num">4</span><span class="lbl">first launches of new Galaxy devices</span><span class="ctx">Samsung, across the US, Europe and Asia</span></div><div class="stat"><span class="num">$5M</span><span class="lbl">B2B programme led</span><span class="ctx">Samsung, US enterprise customer</span></div><div class="stat"><span class="num">96%</span><span class="lbl">faster bug triage</span><span class="ctx">25 min to under 1 min for Google QA</span></div><div class="stat"><span class="num">22x</span><span class="lbl">pages getting Google visits</span><span class="ctx">427 to 9,334 after a Next.js rebuild</span></div><div class="stat"><span class="num">30%</span><span class="lbl">lift in paid conversion</span><span class="ctx">GA4 funnel tracking and pricing tests</span></div><div class="stat"><span class="num">1M+</span><span class="lbl">jobs added to avua</span><span class="ctx">Jobs feed partnership, 3x site visits</span></div><div class="stat"><span class="num">3,000+</span><span class="lbl">QA hours saved</span><span class="ctx">GenAI tools for Google's QA teams</span></div><div class="stat"><span class="num">7x</span><span class="lbl">faster code-to-live</span><span class="ctx">5.6 days to 0.8 days at avua</span></div><div class="stat"><span class="num">100+</span><span class="lbl">critical issues fixed in 1 month</span><span class="ctx">3 Galaxy launches with Reliance Jio</span></div></div></div></section>
+<section id="samsung" class="samsung"><div class="wrap">
+<div class="sam-head"><h2>Samsung spotlight</h2>
+<p class="sam-big"><span class="big">4</span><span class="big-txt">first launches of new Galaxy smartphones and tablets</span></p>
+<p class="sam-text">4 years at Samsung R&amp;D, Noida. I started by writing code for Galaxy Watch 4, then moved to TPM, owning device launches and software upgrades with carriers across the US, Europe and Asia.</p>
+<ul class="carriers"><li>Verizon</li><li>AT&amp;T</li><li>T-Mobile</li><li>Airtel</li><li>Reliance Jio</li><li>Nepal Doorsanchar</li></ul></div>
+<div class="carousel sam-car static-lg"><div class="sec-head"><p class="hint">Swipe for the full record</p><div class="nav-btns"><button type="button" data-dir="-1" aria-label="Previous">&#8249;</button><button type="button" data-dir="1" aria-label="Next">&#8250;</button></div></div><div class="track tiles sam-grid"><div class="tile"><b>26+</b><span>software upgrades: 6 Android OS upgrades and 20+ upgrade projects</span></div><div class="tile"><b>100+</b><span>critical issues fixed in 1 month for 3 Galaxy launches with Reliance Jio</span></div><div class="tile"><b>$5M</b><span>B2B programme for a US enterprise customer. Q1 2022 award.</span></div><div class="tile"><b>Q4 2022</b><span>Employee of the Quarter for the low-memory Galaxy A02s</span></div><div class="tile"><b>30+</b><span>Android models taken through QA and software certification</span></div><div class="tile"><b>3</b><span>major US carriers planned for: AT&amp;T, Verizon and T-Mobile</span></div><div class="tile"><b>10K+</b><span>users reached with 4G LTE Wi-Fi in Nepal</span></div><div class="tile"><b>4,800+</b><span>lines of code for Galaxy Watch 4 OS, top 10 contributor</span></div></div></div></div></section>
+<section id="experience"><div class="wrap">
+<div class="sec-head"><div><h2>Experience</h2><p class="hint">Tap a role to see every point</p></div></div>
+<div class="tl"><div class="tl-item"><span class="tl-dot" aria-hidden="true"></span><details class="role" id="role-avua">
+<summary><span class="r-co">avua</span><span class="r-toggle"><span class="c">All 12 points</span><span class="o">Close</span></span>
+<span class="r-title">Founding Product Manager</span><span class="r-meta">Nov 2025 to now, Remote, Delhi</span><span class="r-key">$1M+ ARR, 30% higher paid conversion, 22x Google reach</span></summary>
+<div class="r-body"><p class="r-about">AI hiring and contractor management platform for job seekers (B2C) and employers (B2B).</p><ul><li>Took a two-sided AI hiring marketplace from 0-to-1 to <b>$1M+ ARR</b>. I own the vision, roadmap and KPIs across the journey for job seekers and employers, and lead a <b>12-member</b> engineering, design and marketing team.</li><li>Lifted paid conversion <b>30%</b>. I tracked drop-off at every funnel step in GA4, ran A/B tests on pricing and launched a personalised, location-based CV analysis trial.</li><li>Launched <b>2 paid GenAI products</b>, an AI mock interview and an AI CV editor. I designed how they make money: a one-interview free trial to drive activation, interview packs and payment integrations.</li><li>Grew pages getting Google visits <b>22x</b> (427 to 9,334). I found that client-side rendering was hurting SEO and led a Next.js rebuild. Automated SEO landing pages grew <b>16x</b> (74 to 1,209).</li><li>Drove <b>3x site visits</b> with a jobs feed partnership that added <b>1M+ jobs</b> as a new acquisition and revenue channel.</li><li>Lifted sales <b>20%</b> with an affiliate and influencer programme. Partners promote avua with our coupon codes and earn a commission on each purchase.</li><li>Cut email cost <b>80%</b> (to about $0.10 per 1,000 emails) by moving campaigns in-house. Built an <b>11-step</b> lifecycle journey that segments repeat users and wins back checkout drop-offs.</li><li>Built <b>5 contractor workflows</b> end to end through a third-party vendor integration: contracts, timesheets, time off, invoices and payouts. Compliance checks run inside the flow and rehiring takes one click.</li><li>Launched a <b>2-role team hiring workspace</b> for employers (shared jobs, notes, stage changes, activity log) and an AI eligibility check that replaced manual CV review with clear fit evidence.</li><li>Raised security fixes <b>2.6x</b> (3.5 to 9.2 a month) while leading ISO/IEC 42001 audit readiness. Signed auditor responses with evidence from code, closed pen test findings and added CodeQL scans.</li><li>Shipped <b>35% more releases</b> with 19% fewer engineers. Code-to-live became <b>7x faster</b> (5.6 to 0.8 days) after I cut the Jira workflow from 10 statuses to 5 and led automation.</li><li>Opened a new B2B revenue line with <b>university licensing</b>.</li></ul></div></details></div><div class="tl-item"><span class="tl-dot" aria-hidden="true"></span><details class="role" id="role-virtusa">
+<summary><span class="r-co">Virtusa, for Google</span><span class="r-toggle"><span class="c">All 6 points</span><span class="o">Close</span></span>
+<span class="r-title">Product Manager (Lead Consultant)</span><span class="r-meta">May 2025 to Jan 2026, Hyderabad</span><span class="r-key">2 GenAI products live, 96% faster triage, 3,000+ hours saved</span></summary>
+<div class="r-body"><p class="r-about">GenAI products for Google's 200-person QA organisation.</p><ul><li>Shipped <b>2 GenAI products</b> into production for Google's <b>200-person</b> QA organisation. I owned discovery, strategy and roadmap, and managed stakeholders from Virtusa VP to Google Senior TPM.</li><li>Cut bug triage time <b>96%</b> (25 min to under 1 min) by shipping a multi-agent AI system for bug triage and test case generation with engineering and data science.</li><li>Cut test case writing from <b>5 minutes to 15 seconds</b> per case with a test case generation agent.</li><li>Saved <b>3,000+ manual QA hours</b> and lifted test coverage <b>30%</b> as the AI tools scaled across global QA teams.</li><li>Enabled <b>25% faster decisions</b> for <b>300 weekly active users</b> by launching a RAG documentation assistant and a product analytics dashboard that tracked adoption, engagement and feedback.</li><li>Built AI guardrails for both products before they went to production.</li></ul></div></details></div><div class="tl-item"><span class="tl-dot" aria-hidden="true"></span><details class="role" id="role-servicenow">
+<summary><span class="r-co">ServiceNow</span><span class="r-toggle"><span class="c">All 4 points</span><span class="o">Close</span></span>
+<span class="r-title">Senior Product Manager Intern</span><span class="r-meta">Apr 2024 to May 2024, Bangalore</span><span class="r-key">$213M TAM sized, MVP recommended</span></summary>
+<div class="r-body"><p class="r-about">Cloud cost optimisation (FinOps), B2B SaaS.</p><ul><li>Sized a <b>$213M TAM</b> in B2B SaaS cloud cost optimisation (FinOps) and compared <b>2 key competitors</b> to recommend a prioritised MVP.</li><li>Proposed solutions to cut client cloud costs by up to <b>20%</b>, with pricing models and a product roadmap.</li><li>Wrote <b>3 epics and 17 user stories</b> with acceptance criteria, turning unclear customer needs into clear requirements.</li><li>Ran sales demos and made marketing material for the sales team.</li></ul></div></details></div><div class="tl-item"><span class="tl-dot" aria-hidden="true"></span><details class="role" id="role-samsung">
+<summary><span class="r-co">Samsung R&amp;D</span><span class="r-toggle"><span class="c">All 13 points</span><span class="o">Close</span></span>
+<span class="r-title">TPM, after a year as Software Engineer</span><span class="r-meta">Jun 2019 to Jun 2023, Noida</span><span class="r-key">4 first launches, 26+ upgrades, $5M B2B programme</span></summary>
+<div class="r-body"><p class="r-about">Galaxy smartphones, tablets and Galaxy Watch.</p><p class="r-sub">TPM, Jun 2020 to Jun 2023</p><ul><li>Led <b>4 first launches</b> of new Galaxy smartphones and tablets and <b>26+ software upgrades</b> (6 Android OS upgrades and 20+ upgrade projects) across the US, Europe and Asia, with carriers including Verizon, AT&amp;T, Airtel and Jio.</li><li>Oversaw software development and launch planning for new devices for all <b>3 major US carriers</b>: AT&amp;T, Verizon and T-Mobile.</li><li>Resolved <b>100+ critical issues in 1 month</b> to protect the Day-1 user experience for <b>3 Galaxy launches</b> with Reliance Jio.</li><li>Won the <b>Q1 2022</b> quarterly award for leading a <b>$5M B2B programme</b> for a US enterprise customer.</li><li>Won Employee of the Quarter for <b>Q4 2022</b> for improving the low-memory Galaxy A02s, using feedback from the Samsung Members portal and fixing compliance risks.</li><li>Reached <b>10K+ users</b> by owning the product lifecycle of the 4G LTE Namaste Wi-Fi rollout with Nepal Doorsanchar Company.</li><li>Turned PRDs into delivery roadmaps and managed scope, timelines and risk across the product cycle.</li><li>Coordinated QA for <b>30+ Android models</b>, covering Google binary checks and Galaxy software certifications.</li><li>Saved <b>2 person-months per cycle</b> by spotting a manual project-setup bottleneck and shipping an automation tool.</li><li>Worked with ODM partners on Galaxy devices such as the A03s.</li></ul><p class="r-sub">Software Engineer, Jun 2019 to Jun 2020</p><ul><li>Pushed <b>4,800+ lines of code</b> for Galaxy Watch 4 OS on the Digital Health team, ranking among the <b>top 10 contributors</b>.</li><li>Earned a commendation from the Project Director for raising unit test coverage from <b>68% to 71%</b> for the Health module.</li><li>Ran training sessions on our code modules for new hires.</li></ul></div></details></div></div></div></section>
+<section id="work"><div class="wrap">
+<div class="sec-head"><div><h2>Case studies and builds</h2><p class="hint">Case studies and side builds. Tap to open.</p></div></div>
+<div class="cases"><a class="case" href="assets/Saregama_Anonymous.pdf" target="_blank" rel="noopener"><img src="assets/images/1_Saregama.png" alt="Saregama business case cover"><span class="c-body"><span class="c-meta">3rd of 3,000 teams</span><span class="c-title">Saregama business case</span><span class="c-text">A go-to-market plan to move influencer marketing online through a web portal.</span><span class="c-link">Read PDF</span></span></a><a class="case" href="assets/BigBasket_Anonymous.pdf" target="_blank" rel="noopener"><img src="assets/images/2_BigBasket.png" alt="BigBasket teardown cover"><span class="c-body"><span class="c-meta">2nd of 475 teams</span><span class="c-title">BigBasket teardown</span><span class="c-text">Customer pain points and growth features to lift adoption and retention.</span><span class="c-link">Read PDF</span></span></a><a class="case" href="assets/4_GoogleMaps.pdf" target="_blank" rel="noopener"><img src="assets/images/4_GMaps.png" alt="Google Maps travel guide cover"><span class="c-body"><span class="c-meta">College winner</span><span class="c-title">Google Maps travel guide</span><span class="c-text">A personalised travel guide inside Maps, built around how people plan trips.</span><span class="c-link">Read PDF</span></span></a><a class="case" href="assets/5_Indigo.pdf" target="_blank" rel="noopener"><img src="assets/images/5_Indigo.png" alt="IndiGo direct booking cover"><span class="c-body"><span class="c-meta">Growth strategy</span><span class="c-title">IndiGo direct booking</span><span class="c-text">How IndiGo can get more people to book on its own website and lower its CAC.</span><span class="c-link">Read PDF</span></span></a><a class="case" href="assets/6_Flipkart.pdf" target="_blank" rel="noopener"><img src="assets/images/6_Flipkart.png" alt="Flipkart Minutes cover"><span class="c-body"><span class="c-meta">Quick commerce</span><span class="c-title">Flipkart Minutes</span><span class="c-text">An entry plan for Flipkart's quick commerce business, from positioning to operating model.</span><span class="c-link">Read PDF</span></span></a><a class="case" href="assets/CultFit+Practo_ANONYMOUS.pdf" target="_blank" rel="noopener"><img src="assets/images/3_CultPracto.png" alt="Cult.fit and Practo cover"><span class="c-body"><span class="c-meta">Strategy</span><span class="c-title">Cult.fit and Practo</span><span class="c-text">Product ideas that come from putting a fitness app and a health app together.</span><span class="c-link">Read PDF</span></span></a><a class="case" href="https://github.com/PC97/AudioToText" target="_blank" rel="noopener"><span class="ph">Side build</span><span class="c-body"><span class="c-meta">Side build</span><span class="c-title">On-device voice to text</span><span class="c-text">An AI transcription app that keeps your audio off the cloud.</span><span class="c-link">View code</span></span></a><a class="case" href="https://id-preview--d2048015-261e-444b-973c-0d7e99398b90.lovable.app/screener" target="_blank" rel="noopener"><span class="ph">Side build</span><span class="c-body"><span class="c-meta">Side build</span><span class="c-title">Team delivery planner</span><span class="c-text">Built with Lovable and Supabase. Leadership gets one Gantt view of team workload, planned versus completed.</span><span class="c-link">Open app</span></span></a><a class="case" href="https://github.com/PC97/Help-app" target="_blank" rel="noopener"><img src="assets/images/help1.png" alt="HELP, an SOS safety app cover"><span class="c-body"><span class="c-meta">Won vs 128 teams</span><span class="c-title">HELP, an SOS safety app</span><span class="c-text">An Android app that alerts family in an emergency. Won the Zenith Hackathon on HackerEarth.</span><span class="c-link">View code</span></span></a></div></div></section>
+<section id="skills"><div class="wrap">
+<div class="carousel static-lg"><div class="sec-head"><div><h2>Skills and education</h2><p class="hint">Swipe for more</p></div><div class="nav-btns"><button type="button" data-dir="-1" aria-label="Previous">&#8249;</button><button type="button" data-dir="1" aria-label="Next">&#8250;</button></div></div>
+<div class="track skills"><div class="sk"><h3>Product</h3><div class="chips"><span>Product strategy</span><span>Discovery</span><span>Roadmaps</span><span>PRDs</span><span>0-to-1 builds</span><span>User research</span><span>Prioritisation</span><span>Stakeholder management</span><span>GTM</span></div></div><div class="sk"><h3>Growth</h3><div class="chips"><span>Funnel analysis</span><span>A/B testing</span><span>Pricing</span><span>Monetisation</span><span>SEO</span><span>Lifecycle email</span><span>Retention</span><span>Marketplaces</span></div></div><div class="sk"><h3>AI</h3><div class="chips"><span>GenAI</span><span>LLMs</span><span>AI agents</span><span>Multi-agent systems</span><span>RAG</span><span>Prompt evaluation</span><span>AI guardrails</span><span>Matching and ranking</span></div></div><div class="sk"><h3>B2B SaaS</h3><div class="chips"><span>Workflow automation</span><span>Integrations and APIs</span><span>Role-based access</span><span>ISO/IEC 42001</span><span>Partnerships</span></div></div><div class="sk"><h3>Tools</h3><div class="chips"><span>GA4</span><span>SQL</span><span>Jira</span><span>Figma</span><span>Python</span><span>Agile and Scrum</span></div></div></div></div><div class="edu-grid"><div class="edu"><b>MBA (PGPM), IIM Shillong</b><span>80%. Product management, strategy and pricing. 2023 to 2025.</span></div><div class="edu"><b>B.E. Computer Science</b><span>J.C. Bose University, YMCA. CGPA 8.2/10. 2015 to 2019.</span></div><div class="edu"><b>Certifications</b><span>Certified Scrum Product Owner (CSPO). AI for Product Management, Google and Pendo.</span></div><div class="edu"><b>Competitions</b><span>3rd of 3,000 teams, Saregama case. 2nd of 475 teams, product teardown.</span></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact-box">
+<h2>Let's talk</h2><p class="c-lede">Want to talk about product or AI? Drop me a line.</p>
+<div class="links">
+<a href="mailto:pranjilc@gmail.com">Email <span>pranjilc@gmail.com</span></a>
+<a href="tel:+918512040212">Phone <span>+91 85120 40212</span></a>
+<a href="https://linkedin.com/in/pranjil" target="_blank" rel="noopener">LinkedIn <span>/in/pranjil</span></a>
+<a href="assets/Pranjil_Chaturvedi_CV.pdf" target="_blank" rel="noopener">CV <span>Download PDF</span></a>
+</div></div></div></section>
+</main>
+<footer><div class="wrap">Pranjil Chaturvedi. Delhi NCR, India.</div></footer>
+<script>
+document.querySelectorAll(".carousel").forEach(function(c){
+  var t = c.querySelector(".track");
+  c.querySelectorAll("button[data-dir]").forEach(function(b){
+    b.addEventListener("click", function(){ t.scrollBy({left: Number(b.dataset.dir) * t.clientWidth * 0.8, behavior: "smooth"}); });
+  });
+});
+</script>
 </body>
 </html>
